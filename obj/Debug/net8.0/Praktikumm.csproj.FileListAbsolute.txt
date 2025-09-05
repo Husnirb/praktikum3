@@ -1,0 +1,14 @@
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\bin\Debug\net8.0\Praktikumm.exe
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\bin\Debug\net8.0\Praktikumm.deps.json
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\bin\Debug\net8.0\Praktikumm.runtimeconfig.json
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\bin\Debug\net8.0\Praktikumm.dll
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\bin\Debug\net8.0\Praktikumm.pdb
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.AssemblyInfoInputs.cache
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.AssemblyInfo.cs
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.csproj.CoreCompileInputs.cache
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.dll
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\refint\Praktikumm.dll
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.pdb
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\Praktikumm.genruntimeconfig.cache
+C:\Users\Husni Rasyid Bachrie\source\repos\Praktikumm\Praktikumm\obj\Debug\net8.0\ref\Praktikumm.dll
